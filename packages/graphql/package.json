@@ -1,0 +1,22 @@
+{
+  "name": "@test/graphql",
+  "version": "0.0.0-locked",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24.11",
+    "pnpm": ">=11"
+  },
+  "dependencies": {
+    "@graphql-tools/merge": "9.2.2",
+    "@graphql-tools/schema": "10.0.38",
+    "graphql": "17.0.2",
+    "graphql-scalars": "1.25.0",
+    "join-monster": "4.0.1",
+    "join-monster-graphql-tools-adapter": "0.1.1",
+    "lodash": "4.18.1"
+  },
+  "devDependencies": {
+    "@types/lodash": "4.17.24"
+  }
+}

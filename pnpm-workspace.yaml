@@ -1,0 +1,17 @@
+packages:
+  - './packages/*'
+  - './problem*'
+
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: false
+  sharp: false
+  sqlite3: true
+
+overrides:
+  react-native: 0.86.0
+
+patchedDependencies:
+  eslint-plugin-import: patches/eslint-plugin-import.patch
+  eslint-plugin-react: patches/eslint-plugin-react.patch
+  unicorn-magic: patches/unicorn-magic.patch
